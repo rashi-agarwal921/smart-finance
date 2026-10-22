@@ -2,8 +2,7 @@
  * Transparent transaction service handling data operations for both
  * authenticated accounts (MongoDB API via JWT) and guest sessions (browser localStorage).
  */
-
-const API_BASE = "http://localhost:5000/api";
+import { API_BASE } from "./api";
 const GUEST_STORAGE_KEY = "smart_finance_guest_txs";
 
 // --- GUEST LOCALSTORAGE HELPERS ---

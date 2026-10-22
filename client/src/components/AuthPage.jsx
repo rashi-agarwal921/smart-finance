@@ -17,8 +17,7 @@ import {
   HelpCircle
 } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
-
-const API_BASE = "http://localhost:5000/api";
+import { API_BASE } from "../services/api";
 
 function AuthPage({ onNavigateHome, onAuthSuccess, onContinueGuest }) {
   const { login, continueAsGuest } = useAuth();
